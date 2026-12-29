@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+virt/
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Local database
+db.sqlite3
+
+# Django
+staticfiles/
+media/
+
+# Exported database data
+data.json
+
+# Editor
+.vscode/
+.idea/
